@@ -1,0 +1,15 @@
+# Dependencias locales: se regeneran con npm install.
+node_modules/
+
+# Build de Vite: GitHub Pages usa dist, pero no debe mezclarse con el codigo fuente.
+dist/
+
+# Archivos temporales de herramientas y sistema operativo.
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Configuracion local del editor.
+.vscode/
+.idea/
